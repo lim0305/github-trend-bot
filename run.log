@@ -7,3 +7,42 @@
 ❌ 今日无项目掉榜
 
 [2026-12-11 10:18:26] 未配置飞书webhook，跳过推送
+[2026-12-12 11:59:58] ✅ 今日抓取完成：/Users/onecat/GitHub项目/github-trend-bot/output/github_trend_daily_20261212.csv，总数：15
+[2026-12-12 11:59:58] 【GitHub Trending 每日播报】
+今日上榜总数：15
+
+🆕 新增上榜(7，展示前10个):
+- DietrichGebert/ponytail | https://github.com/DietrichGebert/ponytail
+- KKKKhazix/khazix-skills | https://github.com/KKKKhazix/khazix-skills
+- MervinPraison/PraisonAI | https://github.com/MervinPraison/PraisonAI
+- PathOfBuildingCommunity/PathOfBuilding-PoE2 | https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2
+- cloudflare/security-audit-skill | https://github.com/cloudflare/security-audit-skill
+- weave-os/router | https://github.com/weave-os/router
+- xtool-org/xtool | https://github.com/xtool-org/xtool
+
+❌ 掉榜移出(4):
+- NousResearch/hermes-agent
+- PurpleDoubleD/locally-uncensored
+- elastic/elasticsearch
+- magnitudedev/magnitude
+
+[2026-12-12 11:59:58] 未配置飞书webhook，跳过推送
+[2026-12-12 12:00:24] ✅ 今日抓取完成：/Users/onecat/GitHub项目/github-trend-bot/output/github_trend_daily_20261212.csv，总数：15
+[2026-12-12 12:00:24] 【GitHub Trending 每日播报】
+今日上榜总数：15
+
+🆕 今日无新增上榜项目
+
+❌ 今日无项目掉榜
+
+[2026-12-12 12:00:37] 飞书推送失败：HTTPSConnectionPool(host='no-such-domain-xyz123.example', port=443): Max retries exceeded with url: /hook (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1087)')))
+[2026-12-12 12:02:52] ✅ 今日抓取完成：/Users/onecat/GitHub项目/github-trend-bot/output/github_trend_daily_20261212.csv，总数：15
+[2026-12-12 12:02:52] 【GitHub Trending 每日播报】
+今日上榜总数：15
+
+🆕 今日无新增上榜项目
+
+❌ 今日无项目掉榜
+
+[2026-12-12 12:02:53] ❌ 飞书推送失败：HTTP 200，code=19001，msg=param invalid: incoming webhook access token invalid
+[2026-12-12 12:02:53] 🧹 已清理 1 个超过 90 天的历史 csv

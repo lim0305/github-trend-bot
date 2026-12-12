@@ -1,8 +1,9 @@
 name: Fetch GitHub Trending
 on:
   schedule:
-    - cron: "0 8 * * *"
-      timezone: "Asia/Shanghai"
+    # 注意：GitHub Actions 的 cron 固定按 UTC 解析，不支持 timezone 字段。
+    # "0 0 * * *" = UTC 00:00 = 北京时间 08:00
+    - cron: "0 0 * * *"
   workflow_dispatch:
 jobs:
   crawl:
@@ -26,6 +27,6 @@ jobs:
         run: |
           git config --local user.name "github-actions[bot]"
           git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add output/ run.log || true
+          git add -A output/ run.log || true
           git commit -m "auto update trending $(date +'%Y-%m-%d %H:%M')" || true
           git push

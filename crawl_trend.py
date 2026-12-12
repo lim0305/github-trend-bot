@@ -2,6 +2,7 @@ from gtrending import fetch_repos
 import pandas as pd
 from datetime import datetime
 import os
+import re
 import requests
 from dotenv import load_dotenv
 
@@ -13,6 +14,12 @@ OUT_DIR = os.path.join(BASE, "output")
 LOG_PATH = os.path.join(BASE, "run.log")
 os.makedirs(OUT_DIR, exist_ok=True)
 
+# 历史 csv 保留天数（可用环境变量 KEEP_CSV_DAYS 覆盖），超过则自动清理
+KEEP_CSV_DAYS = int(os.getenv("KEEP_CSV_DAYS", "90"))
+# run.log 超过该体积时只保留最近 LOG_KEEP_LINES 行，避免无限膨胀
+LOG_MAX_BYTES = 512 * 1024
+LOG_KEEP_LINES = 500
+
 
 def log(msg):
     t = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
@@ -20,6 +27,14 @@ def log(msg):
     with open(LOG_PATH, "a", encoding="utf-8") as f:
         f.write(line)
     print(line, end="")
+    try:
+        if os.path.getsize(LOG_PATH) > LOG_MAX_BYTES:
+            with open(LOG_PATH, "r", encoding="utf-8") as f:
+                tail = f.readlines()[-LOG_KEEP_LINES:]
+            with open(LOG_PATH, "w", encoding="utf-8") as f:
+                f.writelines(tail)
+    except Exception:
+        pass
 
 
 def send_feishu(text):
@@ -31,9 +46,51 @@ def send_feishu(text):
         "content": {"text": text}
     }
     try:
-        requests.post(FEISHU_WEBHOOK, json=payload, timeout=10)
+        resp = requests.post(FEISHU_WEBHOOK, json=payload, timeout=10)
+        # 飞书即使 token 无效也返回 HTTP 200，必须看响应体里的 code 才能判断成功
+        try:
+            data = resp.json()
+        except Exception:
+            data = {}
+        code = data.get("code")
+        if resp.status_code == 200 and code == 0:
+            log("✅ 飞书推送成功")
+        else:
+            msg = data.get("msg") or resp.text[:200]
+            log(f"❌ 飞书推送失败：HTTP {resp.status_code}，code={code}，msg={msg}")
     except Exception as e:
-        log(f"飞书推送失败：{e}")
+        log(f"❌ 飞书推送异常：{e}")
+
+
+def clean_text(value):
+    """去掉抓取内容里的换行与多余空白。"""
+    if value is None or (isinstance(value, float) and pd.isna(value)):
+        return ""
+    return re.sub(r"\s+", " ", str(value)).strip()
+
+
+def cleanup_old_csvs():
+    """删除超过 KEEP_CSV_DAYS 天的历史 csv，控制仓库体积。"""
+    removed = 0
+    now = datetime.now()
+    for fname in sorted(os.listdir(OUT_DIR)):
+        if not (fname.startswith("github_trend_") and fname.endswith(".csv")):
+            continue
+        m = re.search(r"_(\d{8})\.csv$", fname)
+        if not m:
+            continue
+        try:
+            d = datetime.strptime(m.group(1), "%Y%m%d")
+        except ValueError:
+            continue
+        if (now - d).days > KEEP_CSV_DAYS:
+            try:
+                os.remove(os.path.join(OUT_DIR, fname))
+                removed += 1
+            except Exception:
+                pass
+    if removed:
+        log(f"🧹 已清理 {removed} 个超过 {KEEP_CSV_DAYS} 天的历史 csv")
 
 
 def get_yesterday_df():
@@ -57,8 +114,8 @@ def run(since="daily", max_push=10):
             rows.append({
                 "repo": r["fullname"],
                 "url": r["url"],
-                "description": r.get("description", ""),
-                "language": r.get("language", ""),
+                "description": clean_text(r.get("description")),
+                "language": clean_text(r.get("language")),
                 "stars": r.get("stars"),
                 "forks": r.get("forks")
             })
@@ -99,6 +156,7 @@ def run(since="daily", max_push=10):
 
         log(msg)
         send_feishu(msg)
+        cleanup_old_csvs()
 
     except Exception as e:
         err_msg = f"❌ 抓取脚本异常：{str(e)}"
