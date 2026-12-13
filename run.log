@@ -46,3 +46,29 @@
 
 [2026-12-12 12:02:53] ❌ 飞书推送失败：HTTP 200，code=19001，msg=param invalid: incoming webhook access token invalid
 [2026-12-12 12:02:53] 🧹 已清理 1 个超过 90 天的历史 csv
+[2026-12-13 12:26:52] ✅ 今日抓取完成：/home/runner/work/github-trend-bot/github-trend-bot/output/github_trend_daily_20261213.csv，总数：12
+[2026-12-13 12:26:52] 【GitHub Trending 每日播报】
+今日上榜总数：12
+
+🆕 新增上榜(7，展示前10个):
+- AlexsJones/llmfit | https://github.com/AlexsJones/llmfit
+- KeygraphHQ/shannon | https://github.com/KeygraphHQ/shannon
+- NousResearch/hermes-agent | https://github.com/NousResearch/hermes-agent
+- abhinavxd/libredesk | https://github.com/abhinavxd/libredesk
+- antoniaci/blackbird | https://github.com/antoniaci/blackbird
+- shiyu-coder/Kronos | https://github.com/shiyu-coder/Kronos
+- twobirdsfly/Hentai-Park | https://github.com/twobirdsfly/Hentai-Park
+
+❌ 掉榜移出(10):
+- KKKKhazix/khazix-skills
+- MiniMax-AI/minimax-code
+- PathOfBuildingCommunity/PathOfBuilding-PoE2
+- XiaomingX/ai-money-maker-handbook
+- forcedotcom/sf-skills
+- hindsightai/hindsight
+- langbot-app/LangBot
+- weave-os/router
+- xtool-org/xtool
+- zed-industries/gpui
+
+[2026-12-13 12:26:52] 未配置飞书webhook，跳过推送
