@@ -72,3 +72,25 @@
 - zed-industries/gpui
 
 [2026-12-13 12:26:52] 未配置飞书webhook，跳过推送
+[2026-12-14 13:11:21] ✅ 今日抓取完成：/home/runner/work/github-trend-bot/github-trend-bot/output/github_trend_daily_20261214.csv，总数：13
+[2026-12-14 13:11:21] 【GitHub Trending 每日播报】
+今日上榜总数：13
+
+🆕 新增上榜(7，展示前10个):
+- Alishahryar1/free-claude-code | https://github.com/Alishahryar1/free-claude-code
+- Genymobile/scrcpy | https://github.com/Genymobile/scrcpy
+- heygen-com/hyperframes | https://github.com/heygen-com/hyperframes
+- horizon-rust/horizon | https://github.com/horizon-rust/horizon
+- openai/openai-cookbook | https://github.com/openai/openai-cookbook
+- openai/skills | https://github.com/openai/skills
+- qbittorrent/qBittorrent | https://github.com/qbittorrent/qBittorrent
+
+❌ 掉榜移出(6):
+- DietrichGebert/ponytail
+- MervinPraison/PraisonAI
+- antoniaci/blackbird
+- cloudflare/security-audit-skill
+- koala73/worldmonitor
+- shiyu-coder/Kronos
+
+[2026-12-14 13:11:21] 未配置飞书webhook，跳过推送
