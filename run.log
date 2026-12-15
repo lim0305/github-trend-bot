@@ -94,3 +94,26 @@
 - shiyu-coder/Kronos
 
 [2026-12-14 13:11:21] 未配置飞书webhook，跳过推送
+[2026-12-15 18:58:35] ✅ 今日抓取完成：/home/runner/work/github-trend-bot/github-trend-bot/output/github_trend_daily_20261215.csv，总数：11
+[2026-12-15 18:58:35] 【GitHub Trending 每日播报】
+今日上榜总数：11
+
+🆕 新增上榜(6，展示前10个):
+- BitterSecurity/Decepticon | https://github.com/BitterSecurity/Decepticon
+- danieldaeschle/rusty-teams | https://github.com/danieldaeschle/rusty-teams
+- mattpocock/skills | https://github.com/mattpocock/skills
+- obra/superpowers | https://github.com/obra/superpowers
+- openai/plugins | https://github.com/openai/plugins
+- shiyu-coder/Kronos | https://github.com/shiyu-coder/Kronos
+
+❌ 掉榜移出(8):
+- AlexsJones/llmfit
+- Alishahryar1/free-claude-code
+- Genymobile/scrcpy
+- KeygraphHQ/shannon
+- abhinavxd/libredesk
+- openai/openai-cookbook
+- openai/skills
+- qbittorrent/qBittorrent
+
+[2026-12-15 18:58:35] 未配置飞书webhook，跳过推送
