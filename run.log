@@ -117,3 +117,23 @@
 - qbittorrent/qBittorrent
 
 [2026-12-15 18:58:35] 未配置飞书webhook，跳过推送
+[2026-12-16 11:23:48] ✅ 今日抓取完成：/home/runner/work/github-trend-bot/github-trend-bot/output/github_trend_daily_20261216.csv，总数：12
+[2026-12-16 11:23:48] 【GitHub Trending 每日播报】
+今日上榜总数：12
+
+🆕 新增上榜(6，展示前10个):
+- Zaneris/passenger | https://github.com/Zaneris/passenger
+- aquasecurity/trivy | https://github.com/aquasecurity/trivy
+- gofiber/fiber | https://github.com/gofiber/fiber
+- jamwithai/production-agentic-rag-course | https://github.com/jamwithai/production-agentic-rag-course
+- shanraisshan/claude-code-best-practice | https://github.com/shanraisshan/claude-code-best-practice
+- vllm-project/vllm-ascend | https://github.com/vllm-project/vllm-ascend
+
+❌ 掉榜移出(5):
+- NousResearch/hermes-agent
+- mksglu/context-mode
+- obra/superpowers
+- shiyu-coder/Kronos
+- twobirdsfly/Hentai-Park
+
+[2026-12-16 11:23:48] 未配置飞书webhook，跳过推送
