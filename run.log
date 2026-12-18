@@ -146,3 +146,19 @@
 ❌ 今日无项目掉榜
 
 [2026-12-17 05:10:06] 未配置飞书webhook，跳过推送
+[2026-12-18 04:37:01] ✅ 今日抓取完成：/home/runner/work/github-trend-bot/github-trend-bot/output/github_trend_daily_20261218.csv，总数：11
+[2026-12-18 04:37:01] 【GitHub Trending 每日播报】
+今日上榜总数：11
+
+🆕 新增上榜(3，展示前10个):
+- commaai/openpilot | https://github.com/commaai/openpilot
+- google-gemini/gemini-skills | https://github.com/google-gemini/gemini-skills
+- obra/superpowers | https://github.com/obra/superpowers
+
+❌ 掉榜移出(4):
+- heygen-com/hyperframes
+- horizon-rust/horizon
+- jamwithai/production-agentic-rag-course
+- vllm-project/vllm-ascend
+
+[2026-12-18 04:37:01] 未配置飞书webhook，跳过推送
