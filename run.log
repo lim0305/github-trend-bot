@@ -162,3 +162,22 @@
 - vllm-project/vllm-ascend
 
 [2026-12-18 04:37:01] 未配置飞书webhook，跳过推送
+[2026-12-19 04:29:35] ✅ 今日抓取完成：/home/runner/work/github-trend-bot/github-trend-bot/output/github_trend_daily_20261219.csv，总数：13
+[2026-12-19 04:29:35] 【GitHub Trending 每日播报】
+今日上榜总数：13
+
+🆕 新增上榜(6，展示前10个):
+- Leonxlnx/cinetic | https://github.com/Leonxlnx/cinetic
+- NVIDIA/physicsnemo | https://github.com/NVIDIA/physicsnemo
+- fastrepl/anarlog | https://github.com/fastrepl/anarlog
+- php/php-src | https://github.com/php/php-src
+- unitycatalog/unitycatalog | https://github.com/unitycatalog/unitycatalog
+- vllm-project/vllm-ascend | https://github.com/vllm-project/vllm-ascend
+
+❌ 掉榜移出(4):
+- BitterSecurity/Decepticon
+- Zaneris/passenger
+- danieldaeschle/rusty-teams
+- gofiber/fiber
+
+[2026-12-19 04:29:35] 未配置飞书webhook，跳过推送
