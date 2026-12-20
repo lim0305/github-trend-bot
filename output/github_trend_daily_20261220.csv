@@ -1,0 +1,15 @@
+﻿repo,url,description,language,stars,forks
+google/GNM,https://github.com/google/GNM,"An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",Python,3094,293
+Leonxlnx/cinetic,https://github.com/Leonxlnx/cinetic,"Cinematic launch films and motion design from code, directed by your coding agent.",TypeScript,5503,352
+sickn33/agentic-awesome-skills,https://github.com/sickn33/agentic-awesome-skills,"3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",Python,52233,7600
+HiveForensics-AI/knolo-core,https://github.com/HiveForensics-AI/knolo-core,"The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",JavaScript,503,278
+mattpocock/skills,https://github.com/mattpocock/skills,Skills for Real Engineers. Straight from my .agents directory.,Shell,353172,29935
+commaai/openpilot,https://github.com/commaai/openpilot,"openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",Python,66244,11642
+fastrepl/anarlog,https://github.com/fastrepl/anarlog,"Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",Rust,11162,910
+NVIDIA/physicsnemo,https://github.com/NVIDIA/physicsnemo,"PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",Python,4159,910
+antirez/ds4,https://github.com/antirez/ds4,"DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",C,24889,2448
+0x4m4/hexstrike-ai,https://github.com/0x4m4/hexstrike-ai,"HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",Python,15821,3280
+seemoo-lab/openhaystack,https://github.com/seemoo-lab/openhaystack,Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.,Swift,15006,756
+immich-app/immich,https://github.com/immich-app/immich,High performance self-hosted photo and video management solution.,TypeScript,122397,7960
+google-gemini/gemini-skills,https://github.com/google-gemini/gemini-skills,"Skills for the Gemini API, SDK and model/agent interactions",Python,7170,722
+HKUDS/Vibe-Trading,https://github.com/HKUDS/Vibe-Trading,"""Vibe-Trading: Your Personal Trading Agent""",Python,40793,6578

@@ -181,3 +181,27 @@
 - gofiber/fiber
 
 [2026-12-19 04:29:35] 未配置飞书webhook，跳过推送
+[2026-12-20 04:14:20] ✅ 今日抓取完成：/home/runner/work/github-trend-bot/github-trend-bot/output/github_trend_daily_20261220.csv，总数：14
+[2026-12-20 04:14:20] 【GitHub Trending 每日播报】
+今日上榜总数：14
+
+🆕 新增上榜(8，展示前10个):
+- 0x4m4/hexstrike-ai | https://github.com/0x4m4/hexstrike-ai
+- HKUDS/Vibe-Trading | https://github.com/HKUDS/Vibe-Trading
+- HiveForensics-AI/knolo-core | https://github.com/HiveForensics-AI/knolo-core
+- antirez/ds4 | https://github.com/antirez/ds4
+- google/GNM | https://github.com/google/GNM
+- immich-app/immich | https://github.com/immich-app/immich
+- seemoo-lab/openhaystack | https://github.com/seemoo-lab/openhaystack
+- sickn33/agentic-awesome-skills | https://github.com/sickn33/agentic-awesome-skills
+
+❌ 掉榜移出(7):
+- aquasecurity/trivy
+- obra/superpowers
+- openai/plugins
+- php/php-src
+- shanraisshan/claude-code-best-practice
+- unitycatalog/unitycatalog
+- vllm-project/vllm-ascend
+
+[2026-12-20 04:14:20] 未配置飞书webhook，跳过推送
