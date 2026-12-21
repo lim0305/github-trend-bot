@@ -205,3 +205,25 @@
 - vllm-project/vllm-ascend
 
 [2026-12-20 04:14:20] 未配置飞书webhook，跳过推送
+[2026-12-21 04:43:54] ✅ 今日抓取完成：/home/runner/work/github-trend-bot/github-trend-bot/output/github_trend_daily_20261221.csv，总数：13
+[2026-12-21 04:43:54] 【GitHub Trending 每日播报】
+今日上榜总数：13
+
+🆕 新增上榜(6，展示前10个):
+- 1jehuang/jcode | https://github.com/1jehuang/jcode
+- SnailSploit/Claude-Red | https://github.com/SnailSploit/Claude-Red
+- ag-ui-protocol/ag-ui | https://github.com/ag-ui-protocol/ag-ui
+- debpalash/VoiceStudio | https://github.com/debpalash/VoiceStudio
+- google-research/harness2 | https://github.com/google-research/harness2
+- openhackai/OpenHack | https://github.com/openhackai/OpenHack
+
+❌ 掉榜移出(7):
+- 0x4m4/hexstrike-ai
+- HKUDS/Vibe-Trading
+- NVIDIA/physicsnemo
+- commaai/openpilot
+- google-gemini/gemini-skills
+- mattpocock/skills
+- seemoo-lab/openhaystack
+
+[2026-12-21 04:43:54] 未配置飞书webhook，跳过推送
