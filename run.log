@@ -250,3 +250,29 @@
 - immich-app/immich
 
 [2026-12-22 05:59:12] 未配置飞书webhook，跳过推送
+[2026-12-23 05:22:18] ✅ 今日抓取完成：/home/runner/work/github-trend-bot/github-trend-bot/output/github_trend_daily_20261223.csv，总数：20
+[2026-12-23 05:22:18] 【GitHub Trending 每日播报】
+今日上榜总数：20
+
+🆕 新增上榜(10，展示前10个):
+- Jakubantalik/transitions.dev | https://github.com/Jakubantalik/transitions.dev
+- NVIDIA/NOCA | https://github.com/NVIDIA/NOCA
+- alibaba/open-code-review | https://github.com/alibaba/open-code-review
+- earendil-works/pi | https://github.com/earendil-works/pi
+- google-research/harness2 | https://github.com/google-research/harness2
+- google/skills | https://github.com/google/skills
+- hacksider/Deep-Live-Cam | https://github.com/hacksider/Deep-Live-Cam
+- nextlevelbuilder/ui-ux-pro-max-skill | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+- twbs/bootstrap | https://github.com/twbs/bootstrap
+- vitejs/vite | https://github.com/vitejs/vite
+
+❌ 掉榜移出(7):
+- HiveForensics-AI/knolo-core
+- HuskerMinion/techo5
+- ZhuLinsen/daily_stock_analysis
+- affaan-m/ECC
+- anomalyco/rune
+- debpalash/VoiceStudio
+- scenario-labs/skills
+
+[2026-12-23 05:22:18] 未配置飞书webhook，跳过推送
