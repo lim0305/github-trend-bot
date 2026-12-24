@@ -276,3 +276,34 @@
 - scenario-labs/skills
 
 [2026-12-23 05:22:18] 未配置飞书webhook，跳过推送
+[2026-12-24 05:27:24] ✅ 今日抓取完成：/home/runner/work/github-trend-bot/github-trend-bot/output/github_trend_daily_20261224.csv，总数：23
+[2026-12-24 05:27:24] 【GitHub Trending 每日播报】
+今日上榜总数：23
+
+🆕 新增上榜(19，展示前10个):
+- apache/kafka | https://github.com/apache/kafka
+- appwrite/appwrite | https://github.com/appwrite/appwrite
+- dmlc/xgboost | https://github.com/dmlc/xgboost
+- electron/electron | https://github.com/electron/electron
+- eslint/eslint | https://github.com/eslint/eslint
+- evanw/esbuild | https://github.com/evanw/esbuild
+- gohugoio/hugo | https://github.com/gohugoio/hugo
+- golang/go | https://github.com/golang/go
+- kalil0321/reverse-api-engineer | https://github.com/kalil0321/reverse-api-engineer
+- keycloak/keycloak | https://github.com/keycloak/keycloak
+...还有 9 条新增，详见csv
+
+❌ 掉榜移出(16):
+- 1jehuang/jcode
+- HKUDS/Vibe-Trading
+- Jakubantalik/transitions.dev
+- Leonxlnx/cinetic
+- MengTo/Skills
+- NVIDIA/garak
+- deepseek-ai/3FS
+- fastrepl/anarlog
+- google-research/harness2
+- google/GNM
+...还有 6 条掉榜
+
+[2026-12-24 05:27:24] 未配置飞书webhook，跳过推送
