@@ -307,3 +307,34 @@
 ...还有 6 条掉榜
 
 [2026-12-24 05:27:24] 未配置飞书webhook，跳过推送
+[2026-12-25 05:10:39] ✅ 今日抓取完成：/home/runner/work/github-trend-bot/github-trend-bot/output/github_trend_daily_20261225.csv，总数：18
+[2026-12-25 05:10:39] 【GitHub Trending 每日播报】
+今日上榜总数：18
+
+🆕 新增上榜(13，展示前10个):
+- BerriAI/litellm | https://github.com/BerriAI/litellm
+- Thysrael/Horizon | https://github.com/Thysrael/Horizon
+- anthropics/sandbox-runtime | https://github.com/anthropics/sandbox-runtime
+- anthropics/skills | https://github.com/anthropics/skills
+- f/prompts.chat | https://github.com/f/prompts.chat
+- fastrepl/anarlog | https://github.com/fastrepl/anarlog
+- google-gemini/demolab | https://github.com/google-gemini/demolab
+- google/skills | https://github.com/google/skills
+- hacksider/Deep-Live-Cam | https://github.com/hacksider/Deep-Live-Cam
+- pingdotgg/t3code | https://github.com/pingdotgg/t3code
+...还有 3 条新增，详见csv
+
+❌ 掉榜移出(18):
+- apache/kafka
+- appwrite/appwrite
+- dmlc/xgboost
+- electron/electron
+- eslint/eslint
+- evanw/esbuild
+- gohugoio/hugo
+- golang/go
+- keycloak/keycloak
+- mlflow/mlflow
+...还有 8 条掉榜
+
+[2026-12-25 05:10:39] 未配置飞书webhook，跳过推送
