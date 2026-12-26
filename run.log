@@ -338,3 +338,29 @@
 ...还有 8 条掉榜
 
 [2026-12-25 05:10:39] 未配置飞书webhook，跳过推送
+[2026-12-26 05:08:57] ✅ 今日抓取完成：/home/runner/work/github-trend-bot/github-trend-bot/output/github_trend_daily_20261226.csv，总数：15
+[2026-12-26 05:08:57] 【GitHub Trending 每日播报】
+今日上榜总数：15
+
+🆕 新增上榜(7，展示前10个):
+- 0x0funky/agent-sprite-forge | https://github.com/0x0funky/agent-sprite-forge
+- Gamer92000/echo-dot-assist | https://github.com/Gamer92000/echo-dot-assist
+- armanlife/arman-vpn-client | https://github.com/armanlife/arman-vpn-client
+- ccch1mneyyy/dsh-Go | https://github.com/ccch1mneyyy/dsh-Go
+- ccch1mneyyy/dsh-TUI | https://github.com/ccch1mneyyy/dsh-TUI
+- mlflow/mlflow | https://github.com/mlflow/mlflow
+- thesysdev/openui | https://github.com/thesysdev/openui
+
+❌ 掉榜移出(10):
+- NVIDIA/NOCA
+- anthropics/sandbox-runtime
+- anthropics/skills
+- earendil-works/pi
+- f/prompts.chat
+- fastrepl/anarlog
+- google/skills
+- hacksider/Deep-Live-Cam
+- stablyai/orca
+- x119/OpenIHU
+
+[2026-12-26 05:08:57] 未配置飞书webhook，跳过推送
