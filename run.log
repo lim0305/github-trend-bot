@@ -364,3 +364,28 @@
 - x119/OpenIHU
 
 [2026-12-26 05:08:57] 未配置飞书webhook，跳过推送
+[2026-12-27 04:56:03] ✅ 今日抓取完成：/home/runner/work/github-trend-bot/github-trend-bot/output/github_trend_daily_20261227.csv，总数：15
+[2026-12-27 04:56:03] 【GitHub Trending 每日播报】
+今日上榜总数：15
+
+🆕 新增上榜(8，展示前10个):
+- RxinnotRstar/Rxinns-video-museum | https://github.com/RxinnotRstar/Rxinns-video-museum
+- agegr/pi-web | https://github.com/agegr/pi-web
+- anthropics/claude-code-action | https://github.com/anthropics/claude-code-action
+- future-agi/future-agi | https://github.com/future-agi/future-agi
+- google/or-tools | https://github.com/google/or-tools
+- meta/astryx | https://github.com/meta/astryx
+- opendatalab/MinerU | https://github.com/opendatalab/MinerU
+- sergebulaev/linkedin-skills | https://github.com/sergebulaev/linkedin-skills
+
+❌ 掉榜移出(8):
+- BerriAI/litellm
+- Gamer92000/echo-dot-assist
+- armanlife/arman-vpn-client
+- ccch1mneyyy/dsh-Go
+- ccch1mneyyy/dsh-TUI
+- mlflow/mlflow
+- pingdotgg/t3code
+- pydantic/monty
+
+[2026-12-27 04:56:03] 未配置飞书webhook，跳过推送
