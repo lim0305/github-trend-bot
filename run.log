@@ -389,3 +389,26 @@
 - pydantic/monty
 
 [2026-12-27 04:56:03] 未配置飞书webhook，跳过推送
+[2026-12-28 05:25:49] ✅ 今日抓取完成：/home/runner/work/github-trend-bot/github-trend-bot/output/github_trend_daily_20261228.csv，总数：13
+[2026-12-28 05:25:49] 【GitHub Trending 每日播报】
+今日上榜总数：13
+
+🆕 新增上榜(6，展示前10个):
+- HeyPuter/everything | https://github.com/HeyPuter/everything
+- NVIDIA/warp | https://github.com/NVIDIA/warp
+- Panniantong/Agent-Reach | https://github.com/Panniantong/Agent-Reach
+- lusor-ai/lusor | https://github.com/lusor-ai/lusor
+- openai/whisper | https://github.com/openai/whisper
+- yushui2022/Moltskin-Browser | https://github.com/yushui2022/Moltskin-Browser
+
+❌ 掉榜移出(8):
+- RxinnotRstar/Rxinns-video-museum
+- alibaba/open-code-review
+- anthropics/claude-code-action
+- future-agi/future-agi
+- kalil0321/reverse-api-engineer
+- meta/astryx
+- nextlevelbuilder/ui-ux-pro-max-skill
+- thesysdev/openui
+
+[2026-12-28 05:25:49] 未配置飞书webhook，跳过推送
