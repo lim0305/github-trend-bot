@@ -412,3 +412,18 @@
 - thesysdev/openui
 
 [2026-12-28 05:25:49] 未配置飞书webhook，跳过推送
+[2026-12-29 06:29:13] ✅ 今日抓取完成：/home/runner/work/github-trend-bot/github-trend-bot/output/github_trend_daily_20261229.csv，总数：11
+[2026-12-29 06:29:13] 【GitHub Trending 每日播报】
+今日上榜总数：11
+
+🆕 新增上榜(2，展示前10个):
+- BitterSecurity/Decepticon | https://github.com/BitterSecurity/Decepticon
+- thisnick/agent-wechat | https://github.com/thisnick/agent-wechat
+
+❌ 掉榜移出(4):
+- HeyPuter/everything
+- agegr/pi-web
+- google-gemini/demolab
+- openai/whisper
+
+[2026-12-29 06:29:13] 未配置飞书webhook，跳过推送
