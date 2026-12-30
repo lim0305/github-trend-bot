@@ -1,0 +1,12 @@
+﻿repo,url,description,language,stars,forks
+0x0funky/agent-sprite-forge,https://github.com/0x0funky/agent-sprite-forge,"Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",Python,13543,1101
+BitterSecurity/Decepticon,https://github.com/BitterSecurity/Decepticon,Autonomous Hacking Agent for Red Team,Python,30763,5413
+Thysrael/Horizon,https://github.com/Thysrael/Horizon,"📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",Python,24048,3104
+thisnick/agent-wechat,https://github.com/thisnick/agent-wechat,"Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",Rust,5395,2207
+shinyobjectz/raea,https://github.com/shinyobjectz/raea,"Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",TypeScript,8172,614
+infiniflow/ragflow,https://github.com/infiniflow/ragflow,RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.,Go,96813,11871
+Panniantong/Agent-Reach,https://github.com/Panniantong/Agent-Reach,"Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",Python,130597,11719
+mattpocock/skills,https://github.com/mattpocock/skills,Skills for Real Engineers. Straight from my .agents directory.,Shell,361188,30561
+pbakaus/impeccable,https://github.com/pbakaus/impeccable,"The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",Rust,133217,8160
+HeyPuter/everything,https://github.com/HeyPuter/everything,We're rebuilding and open-sourcing the world’s software from scratch.,JavaScript,17940,1713
+NousResearch/hermes-agent,https://github.com/NousResearch/hermes-agent,The agent that grows with you,Python,277666,63856

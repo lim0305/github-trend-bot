@@ -427,3 +427,24 @@
 - openai/whisper
 
 [2026-12-29 06:29:13] 未配置飞书webhook，跳过推送
+[2026-12-30 05:35:03] ✅ 今日抓取完成：/home/runner/work/github-trend-bot/github-trend-bot/output/github_trend_daily_20261230.csv，总数：11
+[2026-12-30 05:35:03] 【GitHub Trending 每日播报】
+今日上榜总数：11
+
+🆕 新增上榜(6，展示前10个):
+- HeyPuter/everything | https://github.com/HeyPuter/everything
+- NousResearch/hermes-agent | https://github.com/NousResearch/hermes-agent
+- infiniflow/ragflow | https://github.com/infiniflow/ragflow
+- mattpocock/skills | https://github.com/mattpocock/skills
+- pbakaus/impeccable | https://github.com/pbakaus/impeccable
+- shinyobjectz/raea | https://github.com/shinyobjectz/raea
+
+❌ 掉榜移出(6):
+- NVIDIA/warp
+- google/or-tools
+- lusor-ai/lusor
+- opendatalab/MinerU
+- sergebulaev/linkedin-skills
+- yushui2022/Moltskin-Browser
+
+[2026-12-30 05:35:03] 未配置飞书webhook，跳过推送
