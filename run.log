@@ -448,3 +448,25 @@
 - yushui2022/Moltskin-Browser
 
 [2026-12-30 05:35:03] 未配置飞书webhook，跳过推送
+[2026-12-31 05:37:21] ✅ 今日抓取完成：/home/runner/work/github-trend-bot/github-trend-bot/output/github_trend_daily_20261231.csv，总数：16
+[2026-12-31 05:37:21] 【GitHub Trending 每日播报】
+今日上榜总数：16
+
+🆕 新增上榜(9，展示前10个):
+- OpenBMB/VoxCPM | https://github.com/OpenBMB/VoxCPM
+- coreyhaines31/marketingskills | https://github.com/coreyhaines31/marketingskills
+- cursor/plugins | https://github.com/cursor/plugins
+- firecrawl/firecrawl | https://github.com/firecrawl/firecrawl
+- obra/superpowers | https://github.com/obra/superpowers
+- opendatalab/MinerU | https://github.com/opendatalab/MinerU
+- physicsdolphin/nv-uefi-unlocker | https://github.com/physicsdolphin/nv-uefi-unlocker
+- togg53192-cmd/jailbreaks | https://github.com/togg53192-cmd/jailbreaks
+- yushui2022/Moltskin-Browser | https://github.com/yushui2022/Moltskin-Browser
+
+❌ 掉榜移出(4):
+- HeyPuter/everything
+- Panniantong/Agent-Reach
+- Thysrael/Horizon
+- shinyobjectz/raea
+
+[2026-12-31 05:37:21] 未配置飞书webhook，跳过推送
