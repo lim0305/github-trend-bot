@@ -470,3 +470,29 @@
 - shinyobjectz/raea
 
 [2026-12-31 05:37:21] 未配置飞书webhook，跳过推送
+[2027-01-01 05:56:00] ✅ 今日抓取完成：/home/runner/work/github-trend-bot/github-trend-bot/output/github_trend_daily_20270101.csv，总数：11
+[2027-01-01 05:56:00] 【GitHub Trending 每日播报】
+今日上榜总数：11
+
+🆕 新增上榜(6，展示前10个):
+- KeygraphHQ/shannon | https://github.com/KeygraphHQ/shannon
+- OpenBMB/MiniCPM-o | https://github.com/OpenBMB/MiniCPM-o
+- bytedance/deer-flow | https://github.com/bytedance/deer-flow
+- hatchet-dev/hatchet | https://github.com/hatchet-dev/hatchet
+- shinyobjectz/raea | https://github.com/shinyobjectz/raea
+- soxoj/maigret | https://github.com/soxoj/maigret
+
+❌ 掉榜移出(11):
+- BitterSecurity/Decepticon
+- NousResearch/hermes-agent
+- OpenBMB/VoxCPM
+- coreyhaines31/marketingskills
+- cursor/plugins
+- infiniflow/ragflow
+- obra/superpowers
+- pbakaus/impeccable
+- thisnick/agent-wechat
+- togg53192-cmd/jailbreaks
+...还有 1 条掉榜
+
+[2027-01-01 05:56:00] 未配置飞书webhook，跳过推送
