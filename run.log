@@ -496,3 +496,24 @@
 ...还有 1 条掉榜
 
 [2027-01-01 05:56:00] 未配置飞书webhook，跳过推送
+[2027-01-02 05:26:32] ✅ 今日抓取完成：/home/runner/work/github-trend-bot/github-trend-bot/output/github_trend_daily_20270102.csv，总数：15
+[2027-01-02 05:26:32] 【GitHub Trending 每日播报】
+今日上榜总数：15
+
+🆕 新增上榜(8，展示前10个):
+- AlexsJones/llmfit | https://github.com/AlexsJones/llmfit
+- DavidHDev/react-bits | https://github.com/DavidHDev/react-bits
+- LadybirdBrowser/ladybird | https://github.com/LadybirdBrowser/ladybird
+- NVIDIA/SkillEvaluator | https://github.com/NVIDIA/SkillEvaluator
+- google/osv-scanner | https://github.com/google/osv-scanner
+- huggingface/speech-to-speech | https://github.com/huggingface/speech-to-speech
+- t8y2/motty | https://github.com/t8y2/motty
+- unslothai/unsloth | https://github.com/unslothai/unsloth
+
+❌ 掉榜移出(4):
+- 0x0funky/agent-sprite-forge
+- bytedance/deer-flow
+- opendatalab/MinerU
+- shinyobjectz/raea
+
+[2027-01-02 05:26:32] 未配置飞书webhook，跳过推送
